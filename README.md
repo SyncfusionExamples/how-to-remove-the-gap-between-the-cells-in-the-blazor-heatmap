@@ -34,12 +34,7 @@ The sample focuses on achieving a fully connected HeatMap appearance without unw
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `SampleBlaz` project directory.
-
-```bash
-cd SampleBlaz
-```
-
+3. Ensure you are in the repository root directory, where the `SampleBlaz.csproj` file is located.
 4. Restore project dependencies:
 
 ```bash
